@@ -14,10 +14,13 @@ if(isset($_POST))
 		  $url="index.html#franchise";
 		 
 
-		  $to = 'copenhagenhospitalityandretail@yahoo.com';
+		  $to = 'inquiry@lapinozusa.com';
 		  //$from_email="iampatelprince@gmail.com";
 		  $from_email=$email;
 		  $cc="lapinozeastusa@gmail.com";
+		  $cc1="redmillvaluemart@gmail.com";
+		  $cc2="ketul9015@gmail.com";
+		  $cc2="iampatelprince@gmail.com";
 		   
 		  $subject = 'Franchise Inquiry from Website';
 
@@ -180,6 +183,21 @@ if(isset($_POST))
 					if($cc != "")
 					{
 						$mail->AddCC($cc);
+					}
+					
+					if($cc1 != "")
+					{
+						$mail->AddCC($cc1);
+					}
+					
+					if($cc2 != "")
+					{
+						$mail->AddCC($cc2);
+					}
+					
+					if($cc3 != "")
+					{
+						$mail->AddCC($cc3);
 					}
 
 					if(!$mail->Send()) 
